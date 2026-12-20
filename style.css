@@ -61,3 +61,19 @@ h1, {
     padding: 14px 20px;
     text-decoration: none;
     text-align: cente
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #C83F49;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
