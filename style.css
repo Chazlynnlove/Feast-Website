@@ -63,14 +63,17 @@ h1, {
     text-align: cente
 
 .btn {
-  display: inline-block;
-  padding: 12px 24px;
-  background-color: #C83F49;
-  color: #ffffff;
-  text-decoration: none;
-  font-weight: 600;
-  border-radius: 6px;
-  cursor: pointer;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Rubik Dirt', system-ui;
+    position: relative;
+    padding: 10px 22px;
+    background-color: #ec3750;
+    border-radius: 6px:
+    color: #fff;
+    border: none;
+    
 }
 
 .btn:hover {
