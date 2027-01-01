@@ -1,0 +1,27 @@
+@import "tailwindcss";
+body {
+    margin: 0;
+    background-color: #F1A344;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 60vh;
+}
+
+.feast-title {
+    color: #5D9253;
+}
+
+.hero .hc-lead {
+    color: #5D9253;
+}
+
+.rsvp-button {
+    --hc-primary: #557945;
+    --hc-red: #557945;
+}
