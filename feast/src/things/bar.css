@@ -1,0 +1,9 @@
+#cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    padding: 40px 20px;
+    box-sizing: border-box;
+}

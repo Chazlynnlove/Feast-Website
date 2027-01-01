@@ -25,3 +25,9 @@ body {
     --hc-primary: #557945;
     --hc-red: #557945;
 }
+.feast-sticker {
+    width: 100px;
+    height: auto;
+    display: inline-block;
+    z-index: 100;
+}

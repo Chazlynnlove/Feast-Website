@@ -3,16 +3,22 @@ import '@hackclub/theme'
 import './app.css'
 import TechText from './component/TechText'
 import { HcButton } from '@hackclub/theme'
+import Bar from './things/Bar'
 
 function App() {
   return (
     <>
-      <hc-nav logo-src="pfp-square (1).png">
-        <hc-button slot="cta" size="sm" variant="primary">
-          Sign Up!
-        </hc-button>
-        <hc-theme-toggle />
-      </hc-nav>
+        <hc-nav logo-src="/pfp-square (1).png">
+          <hc-button slot="cta" size="sm" variant="primary">
+            Sign Up!
+          </hc-button>
+
+          <hc-button slot="cta" size="sm" variant="outline">
+            Log in!
+          </hc-button>
+
+          <hc-theme-toggle />
+        </hc-nav>
 
       <div className="hero">
         <div className="feast-title">
@@ -62,14 +68,18 @@ function App() {
       </div>
 
       <hc-sticker
-        src="pfp-square (1).png"
+        src="/pfp-square (1).png"
         alt="Feast sticker"
         rotate="10"
         movable
+        className='feast-sticker'
       />
+
+      <section className="bar-section">
+        <Bar />
+      </section>
     </>
   )
 }
 
 export default App
-
